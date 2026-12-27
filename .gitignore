@@ -1,0 +1,48 @@
+# ---- OS / editors / Jupyter / caches ----
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# ---- generated or bulky: not tracked ----
+temp/*
+!temp/.gitkeep
+r_objects/*
+!r_objects/.gitkeep
+r_outputs/*
+!r_outputs/.gitkeep
+figures/*
+!figures/.gitkeep
+logs/*
+!logs/.gitkeep
+backup/
+notes/
+
+# ---- data and document formats, wherever they appear ----
+*.rds
+*.RDS
+*.rda
+*.RData
+*.h5ad
+*.h5
+*.loom
+*.pdf
+*.png
+*.html
+!r_scripts/knn_hover_viewer/*.html
+
+# ---- neighbour-exactness test: protocol and scripts only, never a run's outputs ----
+tests/neighbour_exactness_verification/runs/*
+!tests/neighbour_exactness_verification/runs/.gitkeep
+
+# ---- SLURM noise ----
+slurm-*.out
+*.err

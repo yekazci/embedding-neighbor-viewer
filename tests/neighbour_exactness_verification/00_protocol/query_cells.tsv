@@ -1,0 +1,163 @@
+dataset	barcode	role
+gbonilla_full	BRD14R2GTGCTATCGTGG	type:B cells
+gbonilla_full	BRD02R3TAGACCCTCATG	type:Border-associated macrophages
+gbonilla_full	BRD02R3TCCGTATCCCTA	type:Endothelial cells
+gbonilla_full	BRD14R2ACTCATCTATTT	type:T cells
+gbonilla_full	BRD14R2CAACATGGCACC	type:Vascular Mural Cells
+gbonilla_full	BRD14R4GCTGTACGTCCT	type:dendritic cells
+gbonilla_full	BRD14R3GGCGTAAGTTAG	type:granulocytes
+gbonilla_full	BRD14R2GTCGCGGTACAC	type:mast cells
+gbonilla_full	BRS02R1TCTTGACGCCCT	type:microglia
+gbonilla_full	BRD02R3ATCTCAGCCCTG	type:myeloid-derived cells
+gbonilla_full	BRD14R3TTTCCAGCTTAG	type:natural killer cells
+gbonilla_full	BRD02R3GATTCGGCCATT	type:oligodendrocytes
+gbonilla_full	BRD02R4GATGTGCCCCTT	random
+gbonilla_full	BRS02R1AGAGACCGCCGC	random
+gbonilla_full	BRS02R4CCTCCGGCCGCG	random
+gbonilla_full	BRD02R4TGTTACGGTTAT	random
+gbonilla_full	BRD14R3AAGGACTCCGTC	random
+gbonilla_full	BRS02R1TTTCGAAACCAC	random
+gbonilla_full	BRS02R1CCCCGTCAGTAG	random
+gbonilla_full	BRD02R4GCACGGTATCCA	random
+gbonilla_full	BRS02R3TGTCCTACCCCG	slide7
+gbonilla10k	BRD14R2GTGCTATCGTGG	type:B cells
+gbonilla10k	BRD02R3TAGACCCTCATG	type:Border-associated macrophages
+gbonilla10k	BRD02R3TCCGTATCCCTA	type:Endothelial cells
+gbonilla10k	BRD14R2ACTCATCTATTT	type:T cells
+gbonilla10k	BRD14R2CAACATGGCACC	type:Vascular Mural Cells
+gbonilla10k	BRD14R4GCTGTACGTCCT	type:dendritic cells
+gbonilla10k	BRD14R3GGCGTAAGTTAG	type:granulocytes
+gbonilla10k	BRD14R2GTCGCGGTACAC	type:mast cells
+gbonilla10k	BRS02R1TCTTGACGCCCT	type:microglia
+gbonilla10k	BRD02R3ATCTCAGCCCTG	type:myeloid-derived cells
+gbonilla10k	BRD14R3TTTCCAGCTTAG	type:natural killer cells
+gbonilla10k	BRD02R3GATTCGGCCATT	type:oligodendrocytes
+gbonilla10k	BRD02R4GATGTGCCCCTT	random
+gbonilla10k	BRS02R1AGAGACCGCCGC	random
+gbonilla10k	BRS02R4CCTCCGGCCGCG	random
+gbonilla10k	BRD02R4TGTTACGGTTAT	random
+gbonilla10k	BRD14R3AAGGACTCCGTC	random
+gbonilla10k	BRS02R1TTTCGAAACCAC	random
+gbonilla10k	BRS02R1CCCCGTCAGTAG	random
+gbonilla10k	BRD02R4GCACGGTATCCA	random
+gbonilla2700	BRD14R2GTGCTATCGTGG	type:B cells
+gbonilla2700	BRD02R3TAGACCCTCATG	type:Border-associated macrophages
+gbonilla2700	BRD02R3TCCGTATCCCTA	type:Endothelial cells
+gbonilla2700	BRD14R2ACTCATCTATTT	type:T cells
+gbonilla2700	BRD14R2CAACATGGCACC	type:Vascular Mural Cells
+gbonilla2700	BRD14R4GCTGTACGTCCT	type:dendritic cells
+gbonilla2700	BRD14R3GGCGTAAGTTAG	type:granulocytes
+gbonilla2700	BRD14R2GTCGCGGTACAC	type:mast cells
+gbonilla2700	BRS02R1TCTTGACGCCCT	type:microglia
+gbonilla2700	BRD02R3ATCTCAGCCCTG	type:myeloid-derived cells
+gbonilla2700	BRD14R3TTTCCAGCTTAG	type:natural killer cells
+gbonilla2700	BRD02R3GATTCGGCCATT	type:oligodendrocytes
+gbonilla2700	BRD02R4GATGTGCCCCTT	random
+gbonilla2700	BRS02R1AGAGACCGCCGC	random
+gbonilla2700	BRS02R4CCTCCGGCCGCG	random
+gbonilla2700	BRD02R4TGTTACGGTTAT	random
+gbonilla2700	BRD14R3AAGGACTCCGTC	random
+gbonilla2700	BRS02R1TTTCGAAACCAC	random
+gbonilla2700	BRS02R1CCCCGTCAGTAG	random
+gbonilla2700	BRD02R4GCACGGTATCCA	random
+gbonilla2700	BRS02R3TGTCCTACCCCG	slide7
+pbmc3k	CGATACGATTCACT	type:B
+pbmc3k	CATGGCCTAGGGTG	type:CD14+ Mono
+pbmc3k	TCAGCGCTGGTATC	type:CD8 T
+pbmc3k	GTTAACCTTGCTTT	type:DC
+pbmc3k	GTTAGGTGCCCAAA	type:FCGR3A+ Mono
+pbmc3k	TGCCAAGATCTCTA	type:Memory CD4 T
+pbmc3k	CACGGGTGGAGGAC	type:NK
+pbmc3k	CAGGCCGAACGACT	type:Naive CD4 T
+pbmc3k	GCGCATCTGGTTAC	type:Platelet
+pbmc3k	AGCGTAACTGAGAA	random
+pbmc3k	AAGCGACTTTGACG	random
+pbmc3k	ACGCCTTGCTCCCA	random
+pbmc3k	CGTAGCCTCTCTCG	random
+pbmc3k	CACTTTGACTCTAT	random
+pbmc3k	TACGCAGACGTCTC	random
+pbmc3k	GTACGTGAACGTTG	random
+pbmc3k	CAGGAACTAACTGC	random
+pbmc3k	AGCCGTCTGAGAGC	random
+pbmc3k	GATAGCACGAAGGC	random
+pbmc3k	GAACACACTGCCTC	random
+pbmc_small	AAATTCGAATCACG	all
+pbmc_small	AAGCAAGAGCTTAG	all
+pbmc_small	AAGCGACTTTGACG	all
+pbmc_small	AATGCGTGGACGGA	all
+pbmc_small	AATGTTGACAGTCA	all
+pbmc_small	ACAGGTACTGGTGT	all
+pbmc_small	ACCAGTGAATACCG	all
+pbmc_small	ACGTGATGCCATGA	all
+pbmc_small	ACTCGCACGAAAGT	all
+pbmc_small	AGAGATGATCTCGC	all
+pbmc_small	AGATATACCCGTAA	all
+pbmc_small	AGGTCATGAGTGTC	all
+pbmc_small	AGTCAGACTGCACA	all
+pbmc_small	AGTCTTACTTCGGA	all
+pbmc_small	ATAAGTTGGTACGT	all
+pbmc_small	ATACCACTCTAAGC	all
+pbmc_small	ATAGGAGAAACAGA	all
+pbmc_small	ATCATCTGACACCA	all
+pbmc_small	ATGCCAGAACGACT	all
+pbmc_small	ATTACCTGCCTTAT	all
+pbmc_small	ATTCAGCTCATTGG	all
+pbmc_small	ATTGCACTTGCTTT	all
+pbmc_small	ATTGTAGATTCCCG	all
+pbmc_small	CATATAGACTAAGC	all
+pbmc_small	CATCAGGATGCACA	all
+pbmc_small	CATCATACGGAGCA	all
+pbmc_small	CATGAGACACGGGA	all
+pbmc_small	CATGCGCTAGTCAC	all
+pbmc_small	CATGGCCTGTGCAT	all
+pbmc_small	CATTACACCAACTG	all
+pbmc_small	CCATCCGATTCGCC	all
+pbmc_small	CCCAACTGCAATCG	all
+pbmc_small	CCTATAACGAGACG	all
+pbmc_small	CGGCACGAACTCAG	all
+pbmc_small	CGTAGCCTGTATGC	all
+pbmc_small	CTAAACCTCTGACA	all
+pbmc_small	CTAAACCTGTGCAT	all
+pbmc_small	CTAACGGAACCGAT	all
+pbmc_small	CTAGGTGATGGTTG	all
+pbmc_small	CTGCCAACAGGAGC	all
+pbmc_small	CTTCATGACCGAAT	all
+pbmc_small	CTTGATTGATCTTC	all
+pbmc_small	GAACCTGATGAACC	all
+pbmc_small	GACATTCTCCACCT	all
+pbmc_small	GACGCTCTCTCTCG	all
+pbmc_small	GAGTTGTGGTAGCT	all
+pbmc_small	GATAGAGAAGGGTG	all
+pbmc_small	GATAGAGATCACGA	all
+pbmc_small	GATATAACACGCAT	all
+pbmc_small	GCACTAGACCTTTA	all
+pbmc_small	GCAGCTCTGTTTCT	all
+pbmc_small	GCGCACGACTTTAC	all
+pbmc_small	GCGCATCTTGCTCC	all
+pbmc_small	GCGTAAACACGGTT	all
+pbmc_small	GCTCCATGAGAAGT	all
+pbmc_small	GGAACACTTCAGAC	all
+pbmc_small	GGCATATGCTTATC	all
+pbmc_small	GGCATATGGGGAGT	all
+pbmc_small	GGCCGATGTACTCT	all
+pbmc_small	GGGTAACTCTAGTG	all
+pbmc_small	GGTGGAGATTACTC	all
+pbmc_small	GTAAGCACTCATTC	all
+pbmc_small	GTCATACTTCGCCT	all
+pbmc_small	GTTGACGATATCGG	all
+pbmc_small	TACAATGATGCTAG	all
+pbmc_small	TACATCACGCTAAC	all
+pbmc_small	TACGCCACTCCGAA	all
+pbmc_small	TACTCTGAATCGAC	all
+pbmc_small	TAGGGACTGAACTC	all
+pbmc_small	TCCACTCTGAGCTT	all
+pbmc_small	TCTGATACACGTGT	all
+pbmc_small	TGACTGGATTCTCA	all
+pbmc_small	TGAGCTGAATGCTG	all
+pbmc_small	TGGTATCTAAACAG	all
+pbmc_small	TTACCATGAATCGC	all
+pbmc_small	TTACGTACGTTCAG	all
+pbmc_small	TTGAGGACTACGCA	all
+pbmc_small	TTGCATTGAGCTAC	all
+pbmc_small	TTGGTACTGAATCC	all
+pbmc_small	TTTAGCTGTACTCT	all

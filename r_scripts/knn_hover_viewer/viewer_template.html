@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>@@TITLE@@</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fcfcfb; color: #0b0b0b;
+               font-family: Calibri, "Segoe UI", Helvetica, Arial, sans-serif; }
+  #app { padding: 14px 18px 24px 18px; }
+  h1 { font-size: 20px; margin: 0 0 4px 0; }
+  #status { color: #52514e; font-size: 13px; margin-bottom: 8px; }
+  #error { display: none; background: #fbe3e3; border: 1px solid #e34948; color: #7a1010;
+           padding: 8px 10px; margin: 8px 0; font-family: monospace; font-size: 13px; white-space: pre-wrap; }
+  #controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 6px 0 10px 0; font-size: 14px; }
+  #controls input[type=number] { width: 64px; }
+  #controls input[type=text] { width: 220px; }
+  /* fixed-height readout box: the text may wrap differently for every cell, but the panels below must never move */
+  #readout { font-size: 15px; font-weight: bold; line-height: 20px; height: 40px; overflow-y: auto; margin: 4px 0 10px 0; }
+  #panels { display: flex; flex-wrap: wrap; gap: 24px; }
+  .panel h2 { font-size: 15px; margin: 0 0 4px 0; }
+  .panel canvas { background: #fcfcfb; border: 1px solid #e4e3df; cursor: crosshair; display: block; }
+  #legend { color: #52514e; font-size: 13px; margin-top: 12px; max-width: 1150px; line-height: 1.5; }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: -1px; margin-right: 3px; }
+</style>
+<script>
+  /* installed first so that ANY later script error shows up on the page instead of a silent white screen */
+  window.addEventListener("error", function (e) {
+    var box = document.getElementById("error");
+    if (box) {
+      box.style.display = "block";
+      box.textContent = "Script error: " + e.message + (e.lineno ? " (line " + e.lineno + ")" : "");
+    }
+  });
+</script>
+</head>
+<body>
+<div id="app">
+  <h1>@@TITLE@@</h1>
+  <div id="status">Loading ...</div>
+  <div id="error"></div>
+  <noscript>This page needs JavaScript.</noscript>
+  <div id="controls">
+    <label>k (cell + neighbours): <input id="k-input" type="number" value="10"></label>
+    <label>Go to cell id: <input id="jump-input" type="text" placeholder="paste a cell id"></label>
+    <button id="jump-button" type="button">Go</button>
+    <label>Dot size: <input id="size-input" type="range" min="0.4" max="4" step="0.1" value="1.7"></label>
+    <label id="ring-label" style="display:none"><input id="ring-toggle" type="checkbox" checked> Black ring on shared neighbours</label>
+  </div>
+  <div id="readout"></div>
+  <div id="panels">
+    <div class="panel" id="panel-left"><h2></h2><canvas></canvas></div>
+    <div class="panel" id="panel-right"><h2></h2><canvas></canvas></div>
+  </div>
+  <div id="legend">
+    Both panels draw the same cells. Hover over a cell (click to pin it, click again to release).
+    <span class="dot" style="background:#2a78d6"></span>nearest cells in the 2D picture &nbsp;
+    <span class="dot" style="background:#eb6834"></span>nearest cells in the reference space &nbsp;
+    <span class="dot" style="background:#fcfcfb;border:2px solid #0b0b0b"></span>black ring: in both &nbsp;
+    &#9670; the hovered cell. k counts the cell itself.
+  </div>
+</div>
+<script id="viewer-data" type="application/json">@@VIEWER_DATA_JSON@@</script>
+<script>
+@@CORE_JS@@
+</script>
+<script>
+@@UI_JS@@
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Site-level Makevars override, used ONLY by pointing R at it for one install:
+#   R_MAKEVARS_SITE=/path/to/knn-embedding-viewer/config/Makevars_site_cxx14
+#
+# Why: motifmatchr's src/Makevars sets `CXX_STD = CXX11`, which compiles with the Makeconf
+# `CXX11STD = -std=gnu++11`. Its dependency RcppArmadillo requires C++14, so the build stops with
+# "C++14 compiler required". Raising CXX11STD to gnu++14 lets packages that still request CXX11 build.
+#
+# Scope: R reads this site file first and ~/.R/Makevars afterwards (that file only sets CPPFLAGS and
+# is untouched). Nothing is changed globally; remove the env var and the override is gone.
+CXX11STD = -std=gnu++14
