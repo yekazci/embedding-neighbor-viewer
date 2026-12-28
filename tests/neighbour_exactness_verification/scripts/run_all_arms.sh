@@ -5,7 +5,7 @@
 #   * V2 (real browser exports) is manual: see runs/<run>/05_viewer_exports/INSTRUCTIONS.md.
 # Run from the project root. Interpreters by absolute path, never activated. Temp files only in temp/scratch/.
 
-PROJECT=/path/to/embedding-neighbor-viewer
+PROJECT=/path/to/single-cell-embedding-neighbour-viewer
 cd "$PROJECT"
 T=tests/neighbour_exactness_verification
 RUN=$T/runs/2026-11-03_run01            # CHANGE for a new run (the frozen protocol in 00_protocol/ is shared; a new run needs a new freeze check)

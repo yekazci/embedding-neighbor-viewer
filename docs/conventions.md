@@ -20,7 +20,7 @@ In this public copy those paths are placeholders. Substitute your own:
 | `/path/to/reporting_env/bin/python3` | Python with numpy, pandas, scipy, scikit-learn |
 | `/path/to/reporting_env/bin/node` | node, for the JavaScript test arms and the UI harness |
 | `/path/to/scanpy_env/bin/python3` | scanpy, used only as an independent comparison arm |
-| `/path/to/embedding-neighbor-viewer` | the project root |
+| `/path/to/single-cell-embedding-neighbour-viewer` | the project root |
 
 R scripts are run with `--vanilla` after `unset R_LIBS_USER R_LIBS_SITE R_LIBS`, so a user
 library cannot shadow the intended one. `config/Makevars_site_cxx14` records the one build

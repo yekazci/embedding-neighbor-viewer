@@ -1,6 +1,6 @@
-# embedding-neighbor-viewer
+# single-cell-embedding-neighbour-viewer
 
-**[Open the interactive example](https://yekazci.github.io/embedding-neighbor-viewer/)**
+**[Open the interactive example](https://yekazci.github.io/single-cell-embedding-neighbour-viewer/)**
 43,269 cells, runs entirely in your browser.
 
 A UMAP or t-SNE shows you cells in two dimensions, but not which of those positions it had to
@@ -75,7 +75,7 @@ against, and whether the pages are readable, are not questions a test settles.
 
 ## Example data
 
-The [live example](https://yekazci.github.io/embedding-neighbor-viewer/) is served by GitHub
+The [live example](https://yekazci.github.io/single-cell-embedding-neighbour-viewer/) is served by GitHub
 Pages. The file itself is `examples/gbonilla_full_umap_annot_ringtoggle_center.html`, 6.8 MB
 and self-contained, so you can also clone the repo and open it offline. GitHub shows HTML files
 as source, so the link above rather than the file view is what you want.
@@ -103,7 +103,7 @@ rather than the results. Reproducing them means supplying the data and working t
 `analysis/`.
 
 Interpreter and library paths have been replaced by `/path/to/...` placeholders, and the
-project root appears as `/path/to/embedding-neighbor-viewer`. Substitute your own before
+project root appears as `/path/to/single-cell-embedding-neighbour-viewer`. Substitute your own before
 running anything.
 
 Built with coding agents. That is why each script carries explicit input and output headers,
