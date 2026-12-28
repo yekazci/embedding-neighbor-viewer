@@ -38,6 +38,8 @@ notes/
 *.png
 *.html
 !r_scripts/knn_hover_viewer/*.html
+!examples/*.html
+!index.html
 
 # ---- neighbour-exactness test: protocol and scripts only, never a run's outputs ----
 tests/neighbour_exactness_verification/runs/*
